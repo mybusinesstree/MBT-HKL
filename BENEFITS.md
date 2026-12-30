@@ -1,5 +1,7 @@
 # Who benefits from the Human Knowledge License?
 
+[Download the free MBT Shield Creator Guide (PDF, 2 pages)](https://mybusinesstree.com/mbt-shield/creator-guide.pdf)
+
 **The New Data Economy · The last frontier is human experience**
 
 It took Mae Ellis years at the workbench to notice why a clock lost a minute every afternoon. It took her one evening to write the guide. If a company wants to build a paid answer service around explanations like hers, she should have a voice in that decision and a chance to share in the value.

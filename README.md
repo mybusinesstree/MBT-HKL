@@ -1,5 +1,7 @@
 # MyBusinessTree Human Knowledge License
 
+[Download the free MBT Shield Creator Guide (PDF, 2 pages)](https://mybusinesstree.com/mbt-shield/creator-guide.pdf)
+
 **MBT-HKL 0.1 · Discussion draft for independent legal review**
 
 ## The New Data Economy
